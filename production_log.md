@@ -5,6 +5,7 @@
 | 項目 | 內容 |
 |---|---|
 | 片名 | 晶片的誕生 |
+| 成品 | https://youtu.be/_S5IqwZH8Xc |
 | 類型 | AI 電影級科普影片 |
 | 受眾 | 大學生，兼顧老師的教學使用 |
 | 預計成片長度 | 6 分 20 秒（開場 45 秒、六章 4 分 55 秒、結語 40 秒） |
@@ -32,11 +33,11 @@
 
 ```mermaid
 flowchart TD
-  A["選題與研究<br/>Claude"] --> B["文案與章節架構<br/>Claude"]
+  A["選題與研究<br/>Claude"] --> B["文案與章節架構<br/>ChatGPT、Claude"]
   B --> C["分鏡 v2，50 個鏡頭<br/>Claude"]
   C --> U{"確認分鏡與台詞<br/>使用者"}
   U -->|需修改| C
-  U -->|確認| D["圖片、影片、台詞提示詞<br/>Claude"]
+  U -->|確認| D["圖片、影片提示詞，台詞<br/>Claude、ChatGPT"]
   D --> E["分鏡圖片，50 多張<br/>Nano Banana 2.1，0 點"]
   D --> G["台詞配音<br/>CloneTTS，本地 API"]
   E --> F["影片，55 段，720p<br/>Omni 1.2／1.1 Flash，938 點"]
